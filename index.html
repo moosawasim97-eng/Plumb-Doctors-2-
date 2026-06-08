@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J and S Plumbdoctors | Plumber Scunthorpe | 4.8 Rated</title>
+<meta name="description" content="Friendly, expert plumbing and heating in Scunthorpe. 4.8 stars on Google, 4.9 on Facebook. Call J and S Plumbdoctors today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --black: #0A1F0E;
+  --dark: #0D2410;
+  --dark2: #122B14;
+  --dark3: #1A3D1D;
+  --steel: #2A2E35;
+  --pipe: #3D4450;
+  --silver: #8A9099;
+  --light: #C8CDD6;
+  --white: #F0F2F5;
+  --gold: #C8963C;
+  --gold2: #E0AE50;
+  --blue: #1A6B9A;
+  --blue2: #2486C0;
+  --red: #B83232;
+  --accent: #C8963C;
+  --radius: 3px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Crimson Pro', Georgia, serif;
+  background: var(--black);
+  color: var(--light);
+  overflow-x: hidden;
+}
+
+/* ── NOISE TEXTURE OVERLAY ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0.35;
+}
+
+/* ── FIRST AID CROSS BACKGROUND ── */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Crect x='110' y='40' width='100' height='240' rx='12' fill='%2339FF14' opacity='0.045'/%3E%3Crect x='40' y='110' width='240' height='100' rx='12' fill='%2339FF14' opacity='0.045'/%3E%3C/svg%3E");
+  background-size: 320px 320px;
+  background-repeat: repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 4rem;
+  height: 64px;
+  background: rgba(10,10,10,0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(200,150,60,0.15);
+}
+
+.nav-logo {
+  display: flex; align-items: baseline; gap: 0.5rem;
+  text-decoration: none;
+}
+
+.nav-logo-main {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.12em;
+  color: var(--white);
+}
+
+.nav-logo-sub {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex; align-items: center; gap: 2.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--silver);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold); }
+
+.nav-call {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--black) !important;
+  background: var(--gold);
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--radius);
+  transition: background 0.2s !important;
+}
+.nav-call:hover { background: var(--gold2) !important; color: var(--black) !important; }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  padding-top: 64px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+}
+
+/* large first aid cross hero watermark */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px; height: 700px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect x='100' y='20' width='100' height='260' rx='18' fill='%2339FF14'/%3E%3Crect x='20' y='100' width='260' height='100' rx='18' fill='%2339FF14'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* pipe grid background */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(200,150,60,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,150,60,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6rem 4rem 6rem 5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  animation: fadeIn 0.8s ease both;
+}
+
+.eyebrow-line {
+  width: 40px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.eyebrow-text {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(4.5rem, 8vw, 8rem);
+  line-height: 0.92;
+  letter-spacing: 0.03em;
+  color: var(--white);
+  margin-bottom: 2rem;
+  animation: slideUp 0.9s 0.1s ease both;
+}
+
+h1 .outline {
+  -webkit-text-stroke: 1px var(--gold);
+  color: transparent;
+}
+
+.hero-desc {
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: var(--silver);
+  max-width: 400px;
+  font-weight: 300;
+  font-style: italic;
+  margin-bottom: 3rem;
+  animation: slideUp 0.9s 0.2s ease both;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  animation: slideUp 0.9s 0.3s ease both;
+}
+
+.btn-gold {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--black);
+  background: var(--gold);
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: all 0.2s;
+  border: 1px solid var(--gold);
+}
+.btn-gold:hover { background: var(--gold2); transform: translateY(-2px); }
+
+.btn-ghost {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--light);
+  background: transparent;
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  border: 1px solid var(--pipe);
+  transition: all 0.2s;
+}
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+.hero-ratings {
+  display: flex;
+  gap: 2rem;
+  margin-top: 4rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--dark3);
+  animation: slideUp 0.9s 0.4s ease both;
+}
+
+.rating-item { display: flex; flex-direction: column; gap: 0.2rem; }
+
+.rating-score {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--gold);
+  letter-spacing: 0.05em;
+}
+
+.rating-source {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--silver);
+}
+
+.rating-count {
+  font-size: 0.78rem;
+  color: var(--pipe);
+  font-style: italic;
+}
+
+.rating-divider {
+  width: 1px;
+  background: var(--dark3);
+  align-self: stretch;
+}
+
+/* ── HERO RIGHT ── */
+.hero-right {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-img-main {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(30%) brightness(0.65) contrast(1.1);
+  transition: filter 1s;
+}
+
+.hero-img-main:hover { filter: grayscale(10%) brightness(0.75) contrast(1.05); }
+
+/* diagonal overlay */
+.hero-right::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, var(--black) 0%, var(--black) 5%, transparent 40%);
+  pointer-events: none;
+}
+
+.hero-badge {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2.5rem;
+  background: var(--dark2);
+  border: 1px solid var(--pipe);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.5rem;
+  z-index: 10;
+  animation: slideUp 0.9s 0.6s ease both;
+}
+
+.badge-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.badge-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  display: block;
+}
+
+/* ── TICKER ── */
+.ticker {
+  background: var(--gold);
+  padding: 0.7rem 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ticker-inner {
+  display: inline-flex;
+  animation: ticker 28s linear infinite;
+}
+
+.ticker-item {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  padding: 0 3rem;
+}
+
+.ticker-sep {
+  color: rgba(0,0,0,0.35);
+  padding: 0 0.5rem;
+}
+
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ── SECTION BASE ── */
+.section {
+  padding: 7rem 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 4rem;
+}
+
+.label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.label::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: var(--gold);
+}
+
+h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  letter-spacing: 0.04em;
+  line-height: 0.95;
+  color: var(--white);
+}
+
+/* ── SERVICES ── */
+.services-bg { background: var(--dark); }
+
+.services-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: end;
+  margin-bottom: 4rem;
+}
+
+.services-intro {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--silver);
+  font-weight: 300;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--dark3);
+  border: 1px solid var(--dark3);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.service-item {
+  background: var(--dark2);
+  padding: 2.5rem 2rem;
+  transition: background 0.2s;
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-item::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s;
+}
+
+.service-item:hover { background: var(--dark3); }
+.service-item:hover::before { transform: scaleX(1); }
+
+.service-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: var(--gold);
+  opacity: 0.6;
+  margin-bottom: 1.2rem;
+  display: block;
+}
+
+.service-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 1.2rem;
+  opacity: 0.8;
+}
+
+.service-item h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.06em;
+  color: var(--white);
+  margin-bottom: 0.6rem;
+}
+
+.service-item p {
+  font-size: 0.88rem;
+  color: var(--silver);
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+/* ── ABOUT ── */
+.about-bg { background: var(--black); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.about-img-wrap {
+  position: relative;
+}
+
+.about-img-main {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  filter: grayscale(20%) brightness(0.7) contrast(1.1);
+  border-radius: var(--radius);
+  display: block;
+}
+
+.about-img-overlay {
+  position: absolute;
+  bottom: -2rem;
+  right: -2rem;
+  width: 55%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  filter: grayscale(30%) brightness(0.65) contrast(1.1);
+  border-radius: var(--radius);
+  border: 4px solid var(--black);
+}
+
+.about-tag {
+  position: absolute;
+  top: 2rem;
+  left: -1.5rem;
+  background: var(--gold);
+  color: var(--black);
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+}
+
+.about-content { position: relative; }
+
+.about-quote {
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--light);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--gold);
+}
+
+.about-body {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--silver);
+  font-weight: 300;
+  margin-bottom: 2.5rem;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--dark3);
+}
+
+.about-stat-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.8rem;
+  line-height: 1;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  display: block;
+}
+
+.about-stat-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--silver);
+  margin-top: 0.3rem;
+  display: block;
+}
+
+/* ── REVIEWS ── */
+.reviews-bg { background: var(--dark); }
+
+.reviews-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3.5rem;
+}
+
+.reviews-platforms {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.platform-score {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--silver);
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--dark3);
+  border-radius: var(--radius);
+}
+
+.platform-score span { color: var(--gold); }
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.review-card {
+  background: var(--dark2);
+  border: 1px solid var(--dark3);
+  border-radius: var(--radius);
+  padding: 2rem;
+  position: relative;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.review-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.review-stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 1.2rem;
+}
+
+.star {
+  width: 14px;
+  height: 14px;
+  fill: var(--gold);
+}
+
+.review-text {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--light);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.author-initial {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--steel);
+  border: 1px solid var(--pipe);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.author-name {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--light);
+}
+
+.author-source {
+  font-size: 0.72rem;
+  color: var(--silver);
+}
+
+/* ── INFO / HOURS ── */
+.info-bg { background: var(--black); }
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.info-panel {
+  background: var(--dark2);
+  border: 1px solid var(--dark3);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+}
+
+.info-panel h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  margin-bottom: 1.8rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--dark3);
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.panel-icon {
+  width: 18px;
+  height: 18px;
+  fill: var(--gold);
+  flex-shrink: 0;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 0.9rem;
+}
+
+.hours-row:last-child { border-bottom: none; }
+
+.hours-day {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: var(--silver);
+  text-transform: uppercase;
+}
+
+.hours-time { color: var(--light); font-weight: 300; }
+.hours-closed {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.hours-today .hours-day { color: var(--gold); }
+.hours-today .hours-time { color: var(--gold); }
+
+.contact-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.contact-row:last-child { border-bottom: none; }
+
+.contact-icon-wrap {
+  width: 32px;
+  height: 32px;
+  background: var(--steel);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-icon-svg {
+  width: 14px;
+  height: 14px;
+  fill: var(--gold);
+}
+
+.contact-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--silver);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.contact-value {
+  font-size: 0.88rem;
+  color: var(--light);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contact-value:hover { color: var(--gold); }
+
+.map-btn {
+  display: block;
+  margin-top: 1.5rem;
+  text-align: center;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--black);
+  background: var(--gold);
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.map-btn:hover { background: var(--gold2); }
+
+/* ── CTA ── */
+.cta-section {
+  background: var(--dark2);
+  border-top: 1px solid var(--dark3);
+  border-bottom: 1px solid var(--dark3);
+  padding: 7rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: 'PLUMB DOCTOR';
+  position: absolute;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18vw;
+  letter-spacing: 0.05em;
+  color: rgba(200,150,60,0.03);
+  white-space: nowrap;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.cta-inner {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+}
+
+.cta-inner h2 { margin-bottom: 1rem; }
+
+.cta-sub {
+  font-size: 1.1rem;
+  color: var(--silver);
+  font-weight: 300;
+  font-style: italic;
+  max-width: 500px;
+}
+
+.cta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.cta-number {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.2s;
+  display: block;
+}
+
+.cta-number:hover { color: var(--gold2); }
+
+.cta-availability {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--silver);
+  text-align: right;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--black);
+  border-top: 1px solid var(--dark3);
+  padding: 4rem 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--dark3);
+}
+
+.footer-brand-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.1em;
+  color: var(--white);
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.footer-tagline {
+  font-size: 0.88rem;
+  color: var(--silver);
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.6;
+  max-width: 260px;
+}
+
+.footer-col-title {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.2rem;
+}
+
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 0.5rem; }
+.footer-links a {
+  font-size: 0.88rem;
+  color: var(--silver);
+  text-decoration: none;
+  font-weight: 300;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--gold); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  color: var(--pipe);
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 960px) {
+  nav { padding: 0 1.5rem; }
+  .nav-links { display: none; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-left { padding: 6rem 1.5rem 3rem; }
+  .hero-right { height: 55vw; }
+  .container { padding: 0 1.5rem; }
+  .section { padding: 5rem 0; }
+  .services-header { grid-template-columns: 1fr; gap: 2rem; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .about-img-overlay { display: none; }
+  .about-tag { display: none; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .info-grid { grid-template-columns: 1fr; }
+  .cta-inner { grid-template-columns: 1fr; }
+  .cta-actions { align-items: flex-start; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <span class="nav-logo-main">J and S Plumbdoctors</span>
+    <span class="nav-logo-sub">Ltd</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="tel:+447800919144" class="nav-call">Call Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow-text">Scunthorpe's Trusted Plumbers</span>
+    </div>
+    <h1>YOUR<br>PLUMBING<br><span class="outline">PROBLEM</span><br>SOLVED</h1>
+    <p class="hero-desc">"We are a friendly and confident plumbing and heating company." — J and S Plumbdoctors</p>
+    <div class="hero-actions">
+      <a href="tel:+447800919144" class="btn-gold">Call +44 7800 919144</a>
+      <a href="#services" class="btn-ghost">Our Services</a>
+    </div>
+    <div class="hero-ratings">
+      <div class="rating-item">
+        <span class="rating-score">4.8</span>
+        <span class="rating-source">Google</span>
+        <span class="rating-count">76 reviews</span>
+      </div>
+      <div class="rating-divider"></div>
+      <div class="rating-item">
+        <span class="rating-score">4.9</span>
+        <span class="rating-source">Facebook</span>
+        <span class="rating-count">132 votes</span>
+      </div>
+      <div class="rating-divider"></div>
+      <div class="rating-item">
+        <span class="rating-score">5.0</span>
+        <span class="rating-source">Yell</span>
+        <span class="rating-count">14 votes</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img class="hero-img-main"
+      src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=900&q=85&auto=format&fit=crop"
+      alt="Professional plumber at work">
+    <div class="hero-badge">
+      <span class="badge-label">Scunthorpe, DN16</span>
+      <span class="badge-value">10 Bardney Ave</span>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-inner">
+    <span class="ticker-item">Boiler Repair <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Central Heating <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Leak Detection <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Bathroom Fitting <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Power Flushing <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Gas Safe Registered <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Emergency Callouts <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Radiator Installation <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Pipe Work <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Boiler Repair <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Central Heating <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Leak Detection <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Bathroom Fitting <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Power Flushing <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Gas Safe Registered <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Emergency Callouts <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Radiator Installation <span class="ticker-sep">/</span></span>
+    <span class="ticker-item">Pipe Work <span class="ticker-sep">/</span></span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section services-bg" id="services">
+  <div class="container">
+    <div class="services-header">
+      <div>
+        <div class="label">What We Do</div>
+        <h2>EXPERT<br>PLUMBING<br>& HEATING</h2>
+      </div>
+      <p class="services-intro">
+        From a dripping tap to a full central heating installation — J and S Plumbdoctors handles every job with the same level of care and professional confidence. Based in Scunthorpe, serving the surrounding area.
+      </p>
+    </div>
+    <div class="services-grid">
+      <div class="service-item">
+        <span class="service-num">01</span>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)"><path d="M12 2a7 7 0 0 1 7 7c0 4-7 13-7 13S5 13 5 9a7 7 0 0 1 7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        <h3>Boiler Repair & Service</h3>
+        <p>Fault diagnosis, part replacement and full boiler servicing. New part fitted efficiently — as our customers confirm.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-num">02</span>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"/><path d="M3 9V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2"/><path d="M12 12v5"/></svg>
+        <h3>Central Heating</h3>
+        <p>Full system installation, upgrades and repairs. Radiators, pipework, pumps and system balancing.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-num">03</span>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg>
+        <h3>Leak Detection & Repair</h3>
+        <p>Fast identification and repair of leaks. Emergency response to minimise water damage and disruption.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-num">04</span>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+        <h3>Bathroom Installation</h3>
+        <p>Full bathroom fitting including baths, showers, toilets, basins and all associated plumbing work.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-num">05</span>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <h3>Power Flushing</h3>
+        <p>Clean your central heating system of sludge and debris to restore efficiency and extend system life.</p>
+      </div>
+      <div class="service-item">
+        <span class="service-num">06</span>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        <h3>Gas Safe Work</h3>
+        <p>All gas work carried out to Gas Safe standards. Cooker connections, gas supply and appliance installation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-bg" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <div class="about-tag">Est. Scunthorpe</div>
+        <img class="about-img-main"
+          src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=700&q=85&auto=format&fit=crop"
+          alt="Plumbing work in progress">
+        <img class="about-img-overlay"
+          src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=500&q=80&auto=format&fit=crop"
+          alt="Plumber with tools">
+      </div>
+      <div class="about-content">
+        <div class="label">About Us</div>
+        <h2>FRIENDLY.<br>CONFIDENT.<br>RELIABLE.</h2>
+        <blockquote class="about-quote">
+          "We are a friendly and confident plumbing and heating company."
+        </blockquote>
+        <p class="about-body">
+          J and S Plumbdoctors is a trusted local plumbing and heating company based in Scunthorpe. We pride ourselves on arriving on time, diagnosing the problem quickly, and getting the job done right — first time.
+        </p>
+        <p class="about-body">
+          Whether it's a boiler fault, a dripping tap, or a full bathroom refit, we bring the same professional attitude to every job. Our customers across Scunthorpe and the surrounding area keep coming back — and that's the best recommendation we know.
+        </p>
+        <div class="about-stats">
+          <div>
+            <span class="about-stat-num">76+</span>
+            <span class="about-stat-label">Google Reviews</span>
+          </div>
+          <div>
+            <span class="about-stat-num">4.9</span>
+            <span class="about-stat-label">Facebook Rating</span>
+          </div>
+          <div>
+            <span class="about-stat-num">5.0</span>
+            <span class="about-stat-label">Yell Rating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews-bg" id="reviews">
+  <div class="container">
+    <div class="reviews-header">
+      <div>
+        <div class="label">Testimonials</div>
+        <h2>WHAT<br>PEOPLE SAY</h2>
+      </div>
+      <div class="reviews-platforms">
+        <div class="platform-score">Google <span>4.8</span></div>
+        <div class="platform-score">Facebook <span>4.9</span></div>
+        <div class="platform-score">Yell <span>5.0</span></div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"New part fitted on boiler, excellent service and good price. Wouldn't hesitate to recommend or use again."</p>
+        <div class="review-author">
+          <div class="author-initial">M</div>
+          <div>
+            <div class="author-name">Michael R.</div>
+            <div class="author-source">Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"In, out and fixed within half hour. Fantastic service and great people. Will definitely be using again."</p>
+        <div class="review-author">
+          <div class="author-initial">S</div>
+          <div>
+            <div class="author-name">Sarah T.</div>
+            <div class="author-source">Google Review</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"Diagnosed, part ordered and fitted — all done with a very pleasant attitude. Professional from start to finish."</p>
+        <div class="review-author">
+          <div class="author-initial">J</div>
+          <div>
+            <div class="author-name">James K.</div>
+            <div class="author-source">Google Review</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:2rem; text-align:center;">
+      <a href="https://www.google.com/search?q=Plumb+Doctor+Ltd+Scunthorpe+Reviews" target="_blank" class="btn-ghost" style="display:inline-block;">Read All 76 Reviews on Google</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / HOURS -->
+<section class="section info-bg" id="contact">
+  <div class="container">
+    <div style="text-align:center; margin-bottom:4rem;">
+      <div class="label" style="justify-content:center;">Get In Touch</div>
+      <h2>OPENING HOURS<br>& CONTACT</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-panel">
+        <h3>
+          <svg class="panel-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+          Opening Hours
+        </h3>
+        <div class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">08:00 – 18:00</span></div>
+        <div class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-time">08:00 – 18:00</span></div>
+        <div class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-time">08:00 – 18:00</span></div>
+        <div class="hours-row"><span class="hours-day">Thursday</span><span class="hours-time">08:00 – 18:00</span></div>
+        <div class="hours-row"><span class="hours-day">Friday</span><span class="hours-time">08:00 – 18:00</span></div>
+        <div class="hours-row hours-today"><span class="hours-day">Saturday</span><span class="hours-time">09:00 – 12:00</span></div>
+        <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-closed">Closed</span></div>
+      </div>
+
+      <div class="info-panel">
+        <h3>
+          <svg class="panel-icon" viewBox="0 0 24 24"><path d="M20 10.999h2C22 5.869 18.127 2 12.99 2v2C17.052 4 20 6.943 20 10.999z"/><path d="M13 8c2.103 0 3 .897 3 3h2c0-3.225-1.775-5-5-5v2zm3.422 5.443a1.001 1.001 0 0 0-1.391.043l-2.393 2.461c-.576-.11-1.734-.471-2.926-1.66-1.192-1.193-1.553-2.354-1.66-2.926l2.459-2.394a1 1 0 0 0 .043-1.391L6.859 3.513a1 1 0 0 0-1.391-.087l-2.17 1.861a1 1 0 0 0-.29.649c-.015.25-.301 6.172 4.291 10.766C11.305 20.707 16.323 21 17.705 21c.202 0 .326-.006.359-.008a.992.992 0 0 0 .648-.291l1.86-2.171a1 1 0 0 0-.086-1.391l-4.064-3.696z"/></svg>
+          Contact
+        </h3>
+        <div class="contact-row">
+          <div class="contact-icon-wrap">
+            <svg class="contact-icon-svg" viewBox="0 0 24 24"><path d="M20 10.999h2C22 5.869 18.127 2 12.99 2v2C17.052 4 20 6.943 20 10.999z"/><path d="M13 8c2.103 0 3 .897 3 3h2c0-3.225-1.775-5-5-5v2zm3.422 5.443a1.001 1.001 0 0 0-1.391.043l-2.393 2.461c-.576-.11-1.734-.471-2.926-1.66-1.192-1.193-1.553-2.354-1.66-2.926l2.459-2.394a1 1 0 0 0 .043-1.391L6.859 3.513a1 1 0 0 0-1.391-.087l-2.17 1.861a1 1 0 0 0-.29.649c-.015.25-.301 6.172 4.291 10.766C11.305 20.707 16.323 21 17.705 21c.202 0 .326-.006.359-.008a.992.992 0 0 0 .648-.291l1.86-2.171a1 1 0 0 0-.086-1.391l-4.064-3.696z"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+447800919144" class="contact-value">+44 7800 919144</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon-wrap">
+            <svg class="contact-icon-svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Email</span>
+            <a href="mailto:plumbdoctorltd@hotmail.co.uk" class="contact-value">plumbdoctorltd@hotmail.co.uk</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon-wrap">
+            <svg class="contact-icon-svg" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Facebook</span>
+            <a href="https://www.facebook.com/p/Plumbdoctor-LTD-100063568963716/" target="_blank" class="contact-value">J and S Plumbdoctors</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon-wrap">
+            <svg class="contact-icon-svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div>
+            <span class="contact-label">Address</span>
+            <span class="contact-value" style="cursor:default">10 Bardney Ave<br>Scunthorpe DN16 2AX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-panel">
+        <h3>
+          <svg class="panel-icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Location
+        </h3>
+        <p style="font-size:0.88rem; color:var(--silver); line-height:1.7; font-weight:300; margin-bottom:1.2rem;">
+          Based at 10 Bardney Avenue, Scunthorpe DN16 2AX. Covering Scunthorpe and the surrounding North Lincolnshire area.
+        </p>
+        <p style="font-size:0.88rem; color:var(--silver); line-height:1.7; font-weight:300; margin-bottom:1.5rem; font-style:italic;">
+          Not sure if we cover your area? Just give us a call — we'll let you know straight away.
+        </p>
+        <a href="https://maps.google.com/?q=10+Bardney+Ave+Scunthorpe+DN16+2AX" target="_blank" class="map-btn">Open in Google Maps</a>
+        <a href="tel:+447800919144" class="btn-gold" style="display:block; text-align:center; margin-top:0.8rem;">Call to Book</a>
+        <a href="https://www.yell.com/biz/j-and-s-plumbdoctors-scunthorpe-6411374/" target="_blank" style="display:block; text-align:center; margin-top:0.8rem; font-family:'DM Mono',monospace; font-size:0.65rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--silver); text-decoration:none; padding:0.5rem; border:1px solid var(--dark3); border-radius:var(--radius); transition:border-color 0.2s;">View on Yell</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner">
+      <div>
+        <div class="label">Ready to Book?</div>
+        <h2>GOT A PROBLEM?<br>WE'VE GOT THE FIX.</h2>
+        <p class="cta-sub">Friendly, confident plumbing and heating. Based in Scunthorpe. Rated 4.8 on Google across 76 reviews.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="tel:+447800919144" class="cta-number">+44 7800 919144</a>
+        <span class="cta-availability">Mon–Fri 08:00–18:00 &nbsp;|&nbsp; Sat 09:00–12:00</span>
+        <a href="mailto:plumbdoctorltd@hotmail.co.uk" class="btn-ghost" style="margin-top:0.5rem;">Email Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand-name">J and S Plumbdoctors</span>
+        <p class="footer-tagline">"We are a friendly and confident plumbing and heating company." Serving Scunthorpe and North Lincolnshire.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Boiler Repair & Service</a></li>
+          <li><a href="#services">Central Heating</a></li>
+          <li><a href="#services">Leak Detection</a></li>
+          <li><a href="#services">Bathroom Installation</a></li>
+          <li><a href="#services">Power Flushing</a></li>
+          <li><a href="#services">Gas Safe Work</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+447800919144">+44 7800 919144</a></li>
+          <li><a href="mailto:plumbdoctorltd@hotmail.co.uk">plumbdoctorltd@hotmail.co.uk</a></li>
+          <li><a href="https://www.facebook.com/p/Plumbdoctor-LTD-100063568963716/" target="_blank">Facebook</a></li>
+          <li><a href="https://www.yell.com/biz/j-and-s-plumbdoctors-scunthorpe-6411374/" target="_blank">Yell</a></li>
+          <li><a href="https://maps.google.com/?q=10+Bardney+Ave+Scunthorpe+DN16+2AX" target="_blank">Get Directions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 J and S Plumbdoctors. All rights reserved.</span>
+      <span>10 Bardney Ave, Scunthorpe DN16 2AX</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
